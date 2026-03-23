@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+    <title>Photo-Editor</title>
+</head>
+
+<body>
+
+
+    <div class="all">
+
+        <div class="photo">
+            <img id="Img" alt="">
+            <canvas id="canvas"></canvas>
+            <label for="upload" id="Lupload">Upload</label>
+            <input type="file" id="upload" hidden>
+
+        </div>
+
+        <div class="filters">
+
+            <ul>
+                <li>
+                    <span id="sat">saturate 100%</span>
+                    <input oninput="Set()" id="saturate" type="range" min="0" max="200" value="100">
+                </li>
+
+                <li>
+                    <span id="con">contrast 100%</span>
+                    <input oninput="Set()" id="contrast" type="range" min="0" max="200" value="100">
+                </li>
+
+                <li>
+                    <span id="bri">brightness 100%</span>
+                    <input oninput="Set()" id="brightness" type="range" min="0" max="200" value="100">
+                </li>
+
+                <li>
+                    <span id="sep">sepia 0%</span>
+                    <input oninput="Set()" id="sepia" type="range" min="0" max="200" value="0">
+                </li>
+
+                <li>
+                    <span id="gs">greyscale 0</span>
+                    <input oninput="Set()" id="grayscale" type="range" min="0" max="1" step="0.1" value="0">
+                </li>
+
+                <li>
+                    <span id="bl">blur 0</span>
+                    <input oninput="Set()" id="blur" type="range" min="0" max="5" step="0.1" value="0">
+                </li>
+
+                <li>
+                    <span id="hue">hue rotate 0 deg</span>
+                    <input oninput="Set()" id="hrotate" type="range" min="0" max="350" value="0">
+                </li>
+
+                <li>
+                    <span id="inv">invert 0%</span>
+                    <input oninput="Set()" id="invert" type="range" min="0" max="100" value="0">
+                </li>
+
+            </ul>
+            <div class="btns"><span onclick="Clear()" id="reset">Reset</span>
+                <a download="image" href="" id="download">Download</a></div>
+        </div>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
